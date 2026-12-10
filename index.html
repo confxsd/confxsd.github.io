@@ -1,5 +1,6 @@
 ---
 ---
+
 <!doctype html>
 <html lang="en">
   <head>
@@ -18,30 +19,57 @@
         --color-bg: #fefdfb;
         --color-accent: #00ff41;
       }
-      * { box-sizing: border-box; }
+      * {
+        box-sizing: border-box;
+      }
       body {
         background: var(--color-bg);
         margin: 0;
         color: var(--color-text);
-        font-family: "Archivo", -apple-system, system-ui, sans-serif;
+        font-family:
+          "Archivo",
+          -apple-system,
+          system-ui,
+          sans-serif;
         font-size: 16px;
         line-height: 1.6;
         -webkit-font-smoothing: antialiased;
       }
-      ::selection { background: var(--color-accent); color: var(--color-text); }
+      ::selection {
+        background: var(--color-accent);
+        color: var(--color-text);
+      }
       a {
         color: inherit;
         text-decoration-color: var(--color-accent);
         text-decoration-thickness: 1px;
         text-underline-offset: 4px;
       }
-      a:hover { text-decoration-thickness: 2px; }
-      a:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
-      main { padding: 56px 32px 96px; }
-      .container { max-width: 760px; margin: 0 auto; }
-      #main { margin-bottom: 72px; }
-      #main p { margin: 0; }
-      ul { list-style: none; padding: 0; margin: 0; }
+      a:hover {
+        text-decoration-thickness: 2px;
+      }
+      a:focus-visible {
+        outline: 2px solid currentColor;
+        outline-offset: 5px;
+      }
+      main {
+        padding: 56px 32px 96px;
+      }
+      .container {
+        max-width: 760px;
+        margin: 0 auto;
+      }
+      #main {
+        margin-bottom: 72px;
+      }
+      #main p {
+        margin: 0;
+      }
+      ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+      }
       #main ul {
         display: flex;
         flex-wrap: wrap;
@@ -49,7 +77,11 @@
         margin-top: 24px;
         font-size: 14px;
       }
-      #content { display: flex; flex-direction: column; gap: 52px; }
+      #content {
+        display: flex;
+        flex-direction: column;
+        gap: 52px;
+      }
       #content section {
         display: grid;
         grid-template-columns: 88px minmax(0, 1fr);
@@ -61,34 +93,67 @@
         color: #68665f;
         margin: 0;
       }
-      #content ul { display: flex; flex-direction: column; gap: 14px; }
-      #content li { min-width: 0; }
-      #code ul { gap: 24px; }
-      .card { display: block; text-decoration: none; }
-      .card-title { font-weight: 500; margin-bottom: 5px; }
-      .card-description { color: #68665f; }
+      #content ul {
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+      }
+      #content li {
+        min-width: 0;
+      }
+      #code ul {
+        gap: 24px;
+      }
+      .card {
+        display: block;
+        text-decoration: none;
+      }
+      .card-title {
+        font-weight: 500;
+        margin-bottom: 5px;
+      }
+      .card-description {
+        color: #68665f;
+      }
       .card:hover .card-title {
         text-decoration: underline;
         text-decoration-color: var(--color-accent);
         text-decoration-thickness: 2px;
         text-underline-offset: 4px;
       }
-      #articles a { text-decoration: none; }
+      #articles a {
+        text-decoration: none;
+      }
       #articles a:hover {
         text-decoration: underline;
         text-decoration-color: var(--color-accent);
         text-decoration-thickness: 2px;
       }
       @media (max-width: 600px) {
-        main { padding: 32px 24px 64px; }
-        #main { margin-bottom: 48px; }
-        #content { gap: 40px; }
-        #content section { grid-template-columns: minmax(0, 1fr); gap: 16px; }
-        #main ul { gap: 12px 20px; }
+        main {
+          padding: 32px 24px 64px;
+        }
+        #main {
+          margin-bottom: 48px;
+        }
+        #content {
+          gap: 40px;
+        }
+        #content section {
+          grid-template-columns: minmax(0, 1fr);
+          gap: 16px;
+        }
+        #main ul {
+          gap: 12px 20px;
+        }
       }
       @media (prefers-reduced-motion: reduce) {
-        #animatedText .animate { transition: none; }
-        #animatedText .animate:hover { transform: none; }
+        #animatedText .animate {
+          transition: none;
+        }
+        #animatedText .animate:hover {
+          transform: none;
+        }
       }
     </style>
 
@@ -134,7 +199,9 @@
           </p>
           <ul>
             <li><a href="https://github.com/confxsd">github</a></li>
-            <li><a href="https://www.linkedin.com/in/itsserhat">linkedin</a></li>
+            <li>
+              <a href="https://www.linkedin.com/in/itsserhat">linkedin</a>
+            </li>
             <li><a href="https://instagram.com/confxsd">instagram</a></li>
             <li><a href="https://www.goodreads.com/confxsd">goodreads</a></li>
           </ul>
@@ -146,25 +213,17 @@
             <ul>
               <li>
                 <a href="https://rome.markets" class="card">
-                  <div class="card-title">Rome | Applied AI lab for markets</div>
+                  <div class="card-title">
+                    Rome | Applied AI lab for markets
+                  </div>
                   <div class="card-description">
                     Experiments in machine reasoning, uncertainty and judgement.
                   </div>
                 </a>
               </li>
               <li>
-                <a href="https://github.com/confxsd/vengine" class="card">
-                  <div class="card-title">vengine | Node-based visual engine</div>
-                  <div class="card-description">
-                    Create consistent images with AI.
-                  </div>
-                </a>
-              </li>
-              <li>
                 <a href="https://zhong.rome.markets" class="card">
-                  <div class="card-title">
-                    Zhōng | AI language companion
-                  </div>
+                  <div class="card-title">Zhōng | AI language companion</div>
                   <div class="card-description">
                     Learn Chinese through conversation.
                   </div>
@@ -176,23 +235,33 @@
           <section id="articles">
             <h2>articles</h2>
             <ul>
-              {% assign articles = site.articles | sort: 'date' | reverse %}
-              {% for article in articles %}
+              {% assign articles = site.articles | sort: 'date' | reverse %} {%
+              for article in articles %}
               <li>
-                <a href="{{ article.url | relative_url }}">{{ article.title | escape }}</a>
+                <a href="{{ article.url | relative_url }}"
+                  >{{ article.title | escape }}</a
+                >
               </li>
               {% endfor %}
               <li>
-                <a href="https://confxsd.substack.com/p/understanding-a-chronic-crisis-last">
+                <a
+                  href="https://confxsd.substack.com/p/understanding-a-chronic-crisis-last"
+                >
                   Understanding a Chronic Crisis: Last 50 Years of Türkiye's
                   Economy
                 </a>
               </li>
               <li>
-                <a href="https://confxsd.substack.com/p/web3-from-the-perspective-of-a-computer">Crypto-world from a computer engineer perspective</a>
+                <a
+                  href="https://confxsd.substack.com/p/web3-from-the-perspective-of-a-computer"
+                  >Crypto-world from a computer engineer perspective</a
+                >
               </li>
               <li>
-                <a href="https://confxsd.substack.com/p/what-is-wrong-with-digital-currencies">What's wrong with digital currencies?</a>
+                <a
+                  href="https://confxsd.substack.com/p/what-is-wrong-with-digital-currencies"
+                  >What's wrong with digital currencies?</a
+                >
               </li>
             </ul>
           </section>
@@ -212,7 +281,9 @@
                 <a href="works/8-politics-2">flap flap!</a>,
                 <a href="works/9-politics-3">oh fortuna</a>
               </li>
-              <li><a href="works/6-run-karma-run/index.html">run, karma. run!</a></li>
+              <li>
+                <a href="works/6-run-karma-run/index.html">run, karma. run!</a>
+              </li>
             </ul>
           </section>
         </div>
